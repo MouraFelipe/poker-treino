@@ -1,0 +1,25 @@
+{
+  "name": "Feltro — Treino de poker",
+  "short_name": "Feltro",
+  "description": "Texas Hold'em contra bots, offline, com fichas virtuais.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c1410",
+  "theme_color": "#114838",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
